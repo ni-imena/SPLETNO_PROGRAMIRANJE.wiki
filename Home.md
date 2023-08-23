@@ -7,7 +7,7 @@
 ## Usage Guide
 
 - [User Guide](https://github.com/ni-imena/SPLETNO_PROGRAMIRANJE/wiki/User-Guide)
-- [Importing Data](/wiki/Usage/Importing-Data.md)
+- [Importing Data](https://github.com/ni-imena/SPLETNO_PROGRAMIRANJE/wiki/Import-data)
 - [Custom Scripting Language](/wiki/Usage/Custom-Scripting-Language.md)
 
 ## Custom Scripting Language
