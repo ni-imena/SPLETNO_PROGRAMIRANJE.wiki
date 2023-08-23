@@ -2,8 +2,7 @@
 
 ## Getting Started
 
-- [Installation Guide](/wiki/Getting-Started/Installation-Guide.md)
-- [Docker Setup](/wiki/Getting-Started/Docker-Setup.md)
+- [Installation Guide](https://github.com/ni-imena/SPLETNO_PROGRAMIRANJE/wiki/Installation-Guide)
 
 ## Usage Guide
 
