@@ -1,0 +1,1 @@
+In case you encounter any bugs or errors in our application, please feel free to contact us via our support email niimena.vr@gmail.com. We're looking forward to hearing any feedback you might have.
