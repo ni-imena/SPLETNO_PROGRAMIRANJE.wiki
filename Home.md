@@ -10,14 +10,10 @@
 - [Importing Data](https://github.com/ni-imena/SPLETNO_PROGRAMIRANJE/wiki/Import-data)
 - [Custom Scripting Language](/wiki/Usage/Custom-Scripting-Language.md)
 
-## Custom Scripting Language
+## Custom Language
 
-- [Scripting Guide](/wiki/Scripting-Language/Scripting-Guide.md)
-- [Scripting Examples](/wiki/Scripting-Language/Scripting-Examples.md)
-
+- [BNF for the Virtual Runner Language](https://github.com/ni-imena/SPLETNO_PROGRAMIRANJE/wiki/Custom-Language)
 
 ## Contributing Guidelines
 
-- [Contributing Guide](/wiki/Contributing/Contributing-Guide.md)
-- [Bug Reports](/wiki/Contributing/Bug-Reports.md)
-- [Feature Requests](/wiki/Contributing/Feature-Requests.md)
+- [Bug Reports](/wiki/Contributing/[Bug-Reports.md](https://github.com/ni-imena/SPLETNO_PROGRAMIRANJE/wiki/Bug-Reports))
